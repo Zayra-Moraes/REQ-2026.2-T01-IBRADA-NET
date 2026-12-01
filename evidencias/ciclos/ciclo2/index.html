@@ -2770,7 +2770,7 @@
 </tr>
 <tr>
 <td>Itens transportados</td>
-<td>US05, US17 e US22 (não demonstradas em 15/11 e concluídas depois: US05 validada em 29/11; US17 e US22 com checklist completo nas issues); US19 e US20 (validadas em 29/11); US15 (falta o critério de login automático).</td>
+<td>US05, US17 e US22 (não demonstradas em 15/11 e concluídas depois: US05 validada em 29/11; US17 e US22 com checklist completo nas issues); US19 e US20 (validadas em 29/11); US15 (concluída em 01/12).</td>
 </tr>
 </tbody>
 </table>
@@ -3096,8 +3096,8 @@
 <td><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-IBRADA-NET/pull/81">#81</a>, <a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-IBRADA-NET/pull/94">#94</a></td>
 <td><code>categoria</code>, <code>user</code> (unitários)</td>
 <td><a href="../../../documento-visao/8_requisitos/#rnf01">RNF01</a>, <a href="../../../documento-visao/8_requisitos/#rnf04">RNF04</a>, <a href="../../../documento-visao/8_requisitos/#rnf08">RNF08</a></td>
-<td><strong>Não concluída</strong></td>
-<td>Na <a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-IBRADA-NET/issues/42">issue #42</a> só falta o critério de login automático (16/17), cuja redação está em revisão.</td>
+<td><strong>Aceita pelo cliente</strong></td>
+<td>Na <a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-IBRADA-NET/issues/42">issue #42</a> todos os critérios marcados em 01/12, incluindo a mensagem de sucesso no cadastro apontada em 22/11.</td>
 </tr>
 <tr>
 <td><a href="../../../planejamento/rastreabilidade/#mapa-interativo">US17</a></td>
@@ -3196,52 +3196,6 @@
 <td>Todas do incremento (<code>US04</code>–<code>US07</code>, <code>US14</code>, <code>US15</code>, <code>US17</code>, <code>US19</code>–<code>US23</code>)</td>
 <td><strong>parcialmente verificado</strong></td>
 <td>Política de senha segura e consentimento LGPD (<code>US23</code>) demonstrados em <a href="../../../atas-reuniao/unidade-3/15-11/#42-autenticacao-cadastro-geral-e-lgpd-us04-us06-us07-us23">15/11</a> e <a href="../../../atas-reuniao/unidade-3/22-11/">22/11</a>, com suítes <code>user</code> e <code>auth</code>. Falta anexar resultado da execução dos testes e validar a transmissão exclusiva via HTTPS/TLS após o deploy em ambiente publicado.</td>
-</tr>
-</tbody>
-</table>
-<h2 id="excecoes-ao-dod">Exceções ao DoD</h2>
-<div class="admonition warning">
-<p class="admonition-title">Proposta — confirmar com a equipe</p>
-<p>As exceções abaixo foram identificadas na revisão de 30/11/2026. A justificativa e o encaminhamento precisam ser confirmados pela equipe e registrados nas issues das histórias, conforme exige a seção 9.2.</p>
-</div>
-<table>
-<thead>
-<tr>
-<th>Exceção</th>
-<th>Histórias afetadas</th>
-<th>Justificativa</th>
-<th>Risco</th>
-<th>Encaminhamento</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Ausência de testes automatizados de interface</td>
-<td>Todas deste incremento</td>
-<td>O projeto não tem suíte de testes de front-end; a verificação das telas foi feita por demonstração ao cliente.</td>
-<td>Regressões visuais ou de fluxo só são percebidas em nova demonstração.</td>
-<td>Registrar como débito técnico; priorizar testes de interface dos fluxos de reserva e cadastro.</td>
-</tr>
-<tr>
-<td>Demonstração fora do ambiente de homologação</td>
-<td>Todas deste incremento</td>
-<td>Não havia ambiente de homologação publicado; as demonstrações ocorreram em ambiente de desenvolvimento ou local.</td>
-<td>O comportamento pode diferir no ambiente publicado.</td>
-<td>Repetir a verificação das jornadas principais após a publicação do MVP (<a href="../../../atas-reuniao/unidade-3/29-11/">ata de 29/11</a>).</td>
-</tr>
-<tr>
-<td>Resultado da execução dos testes não registrado</td>
-<td>Histórias com suíte de back-end</td>
-<td>As suítes existem no repositório, mas o resultado da execução não foi anexado aos PRs ou às issues.</td>
-<td>Não é possível comprovar que os testes passavam no momento do aceite.</td>
-<td>Anexar a saída da execução (ou da integração contínua) ao PR de fechamento do incremento.</td>
-</tr>
-<tr>
-<td>Verificação do RNF07 (disponibilidade de 98%) não comprovada</td>
-<td>US14, US19, US20, US21</td>
-<td>Demonstração pontual e testes locais não comprovam disponibilidade contínua em produção com monitoramento externo a cada 5 minutos.</td>
-<td>Indisponibilidade ou instabilidade do ambiente publicado permanecerem sem detecção nem comprovação do compromisso de 98%.</td>
-<td>Não considerar o RNF07 atendido genericamente; após publicar no ambiente acordado (<a href="../../../atas-reuniao/unidade-3/29-11/">ata de 29/11</a>), configurar monitoramento externo a cada 5 minutos, registrar as medições por um período e documentar esta exceção nas issues correspondentes.</td>
 </tr>
 </tbody>
 </table>

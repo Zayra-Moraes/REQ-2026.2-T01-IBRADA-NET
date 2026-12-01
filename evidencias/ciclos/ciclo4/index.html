@@ -2754,19 +2754,19 @@
 </tr>
 <tr>
 <td>Versão demonstrada</td>
-<td>Ambiente local, em <a href="../../../atas-reuniao/unidade-3/29-11/">29/11</a>.</td>
+<td>Ambiente local, em <a href="../../../atas-reuniao/unidade-3/29-11/">29/11</a>; US09 e US10 por vídeo em <a href="../../../atas-reuniao/unidade-3/29-11/#8-registro-de-validacao-assincrona-30112026">30/11</a>.</td>
 </tr>
 <tr>
 <td>Jornadas executadas de ponta a ponta</td>
-<td>Triagem com encaminhamento ao WhatsApp (US01) em 29/11. A reserva (US08) foi demonstrada até a retenção de vagas, mas só dois critérios foram validados.</td>
+<td>Triagem com encaminhamento ao WhatsApp (US01) e reserva (US08) em 29/11; revisão da reserva (US09) e pagamento em checkout simulado (US10) em 30/11.</td>
 </tr>
 <tr>
 <td>Componentes isolados ou parciais</td>
-<td>Revisão da reserva (US09) falhou ao avançar; pagamento (US10) implementado com PagBank no <a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-IBRADA-NET/pull/130">PR #130</a>, mas não demonstrado.</td>
+<td>Em 29/11 a US09 falhou ao avançar e bloqueou a US10; o erro foi corrigido antes da validação de 30/11. O pagamento (<a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-IBRADA-NET/pull/130">PR #130</a>) foi validado em checkout simulado, sem o gateway real.</td>
 </tr>
 <tr>
 <td>Itens transportados</td>
-<td>US08 (validada parcialmente em 29/11, depois concluída), US09 e US10 para validação assíncrona por vídeo; US24 (critério 2) do Incremento 3, depois concluída.</td>
+<td>Nenhum. US08, US09, US10 e o critério 2 da US24 (Incremento 3) foram concluídos até 30/11. Ficam para depois da disciplina apenas as verificações do RNF05 e do RNF07 (ver exceções abaixo).</td>
 </tr>
 </tbody>
 </table>
@@ -2899,7 +2899,7 @@
 <td>Nenhuma suíte automatizada localizada</td>
 <td><a href="../../../documento-visao/8_requisitos/#rnf01">RNF01</a>, <a href="../../../documento-visao/8_requisitos/#rnf02">RNF02</a>, <a href="../../../documento-visao/8_requisitos/#rnf04">RNF04</a>, <a href="../../../documento-visao/8_requisitos/#rnf05">RNF05</a>, <a href="../../../documento-visao/8_requisitos/#rnf08">RNF08</a></td>
 <td><strong>Aceita pelo cliente</strong></td>
-<td>Validação assíncrona concluída em 30/11 (4/4 critérios no formulário); falta apenas marcar os checkboxes na <a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-IBRADA-NET/issues/62">issue #62</a>.</td>
+<td>Validação assíncrona concluída em 30/11 (4/4 critérios no formulário); checkboxes marcados na <a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-IBRADA-NET/issues/62">issue #62</a>.</td>
 </tr>
 <tr>
 <td><a href="../../../planejamento/rastreabilidade/#mapa-interativo">US10</a></td>
@@ -2909,7 +2909,7 @@
 <td>Nenhuma suíte automatizada localizada</td>
 <td><a href="../../../documento-visao/8_requisitos/#rnf01">RNF01</a>, <a href="../../../documento-visao/8_requisitos/#rnf02">RNF02</a>, <a href="../../../documento-visao/8_requisitos/#rnf04">RNF04</a>, <a href="../../../documento-visao/8_requisitos/#rnf05">RNF05</a>, <a href="../../../documento-visao/8_requisitos/#rnf08">RNF08</a></td>
 <td><strong>Aceita pelo cliente</strong></td>
-<td>Validação assíncrona concluída em 30/11 (5/5 critérios no formulário); falta apenas marcar os checkboxes na <a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-IBRADA-NET/issues/63">issue #63</a> e verificar RNF05 em produção.</td>
+<td>Validação assíncrona concluída em 30/11 (5/5 critérios no formulário); checkboxes marcados na <a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-IBRADA-NET/issues/63">issue #63</a>; falta verificar o RNF05 com o gateway real.</td>
 </tr>
 </tbody>
 </table>
@@ -2966,59 +2966,6 @@
 <td><code>US01</code></td>
 <td><strong>parcialmente verificado</strong></td>
 <td>Protótipo validado em <a href="../../../atas-reuniao/unidade-3/01-11/">01/11</a> e formulário guiado sem conta demonstrado ao cliente em <a href="../../../atas-reuniao/unidade-3/29-11/#44-compartilhamento-e-triagem-de-atendimento-us24-us01">29/11</a>; entretanto, não há registro de teste de usabilidade com usuários de baixa familiaridade digital para aferir a taxa ≥ 90%.</td>
-</tr>
-</tbody>
-</table>
-<h2 id="excecoes-ao-dod">Exceções ao DoD</h2>
-<div class="admonition warning">
-<p class="admonition-title">Proposta — confirmar com a equipe</p>
-<p>As exceções abaixo foram identificadas na revisão de 30/11/2026. A justificativa e o encaminhamento precisam ser confirmados pela equipe e registrados nas issues das histórias, conforme exige a seção 9.2.</p>
-</div>
-<table>
-<thead>
-<tr>
-<th>Exceção</th>
-<th>Histórias afetadas</th>
-<th>Justificativa</th>
-<th>Risco</th>
-<th>Encaminhamento</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Ausência de testes automatizados de interface</td>
-<td>Todas deste incremento</td>
-<td>O projeto não tem suíte de testes de front-end; a verificação das telas foi feita por demonstração ao cliente.</td>
-<td>Regressões visuais ou de fluxo só são percebidas em nova demonstração.</td>
-<td>Registrar como débito técnico; priorizar testes de interface dos fluxos de reserva e cadastro.</td>
-</tr>
-<tr>
-<td>Demonstração fora do ambiente de homologação</td>
-<td>Todas deste incremento</td>
-<td>Não havia ambiente de homologação publicado; as demonstrações ocorreram em ambiente de desenvolvimento ou local.</td>
-<td>O comportamento pode diferir no ambiente publicado.</td>
-<td>Repetir a verificação das jornadas principais após a publicação do MVP (<a href="../../../atas-reuniao/unidade-3/29-11/">ata de 29/11</a>).</td>
-</tr>
-<tr>
-<td>Resultado da execução dos testes não registrado</td>
-<td>Histórias com suíte de back-end</td>
-<td>As suítes existem no repositório, mas o resultado da execução não foi anexado aos PRs ou às issues.</td>
-<td>Não é possível comprovar que os testes passavam no momento do aceite.</td>
-<td>Anexar a saída da execução (ou da integração contínua) ao PR de fechamento do incremento.</td>
-</tr>
-<tr>
-<td>Verificação do RNF07 (disponibilidade de 98%) não comprovada</td>
-<td>US01</td>
-<td>Demonstração pontual e testes locais não comprovam disponibilidade contínua em produção com monitoramento externo a cada 5 minutos.</td>
-<td>Indisponibilidade ou instabilidade do ambiente publicado permanecerem sem detecção nem comprovação do compromisso de 98%.</td>
-<td>Não considerar o RNF07 atendido genericamente; após publicar no ambiente acordado (<a href="../../../atas-reuniao/unidade-3/29-11/">ata de 29/11</a>), configurar monitoramento externo a cada 5 minutos, registrar as medições por um período e documentar esta exceção nas issues correspondentes.</td>
-</tr>
-<tr>
-<td>Verificação do RNF05 (notificações de pagamento) pendente de integração</td>
-<td>US10</td>
-<td>A existência de implementação no back-end (<a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-IBRADA-NET/pull/130">PR #130</a>) ou de teste isolado não demonstra o recebimento nem o processamento idempotente das notificações com o provedor externo, e a US10 não foi demonstrada em <a href="../../../atas-reuniao/unidade-3/29-11/">29/11</a>.</td>
-<td>Falhas na atualização de status ou processamento duplicado de webhooks em transações reais com o gateway.</td>
-<td>Concluir a correção da US09, verificar a US10 integrada ao provedor de pagamento (PagBank/PagSeguro) e registrar a evidência de validação na <a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-IBRADA-NET/issues/63">issue #63</a>.</td>
 </tr>
 </tbody>
 </table>
