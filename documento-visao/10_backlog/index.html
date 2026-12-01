@@ -1,0 +1,3499 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentação de requisitos de software para o projeto web">
+      
+      
+        <meta name="author" content="Seu Projeto">
+      
+      
+        <link rel="canonical" href="https://mdsreq-fga-unb.github.io/REQ-2026.2-T01-IBRADA-NET/documento-visao/10_backlog/">
+      
+      
+        <link rel="prev" href="../9_dor_dod/">
+      
+      
+        <link rel="next" href="../11_licoes/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>10 Backlog do Produto - Documentação de Requisitos</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/custom.css">
+    
+      <link rel="stylesheet" href="../../evidencias/prototipos/carousel.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="light" data-md-color-primary="custom" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#10-backlog-do-produto" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Documentação de Requisitos" class="md-header__button md-logo" aria-label="Documentação de Requisitos" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Documentação de Requisitos
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              10 Backlog do Produto
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="light" data-md-color-primary="custom" data-md-color-accent="indigo"  aria-label="Modo escuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Modo escuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="dark" data-md-color-primary="custom" data-md-color-accent="indigo"  aria-label="Modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../planejamento/rastreabilidade/" class="md-tabs__link">
+          
+  
+  
+  Planejamento e Escopo
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../1_cenarioAtual/" class="md-tabs__link">
+          
+  
+  
+  Visão do Produto e Projeto
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../atas-reuniao/unidade-1/24-08/" class="md-tabs__link">
+          
+  
+  
+  Atas de Reunião
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../documentacao/glossario/" class="md-tabs__link">
+          
+  
+  
+  Documentação
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../videos/entrega-videos/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Entrega de vídeos
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../referencias/referencia/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Referências
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Documentação de Requisitos" class="md-nav__button md-logo" aria-label="Documentação de Requisitos" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Documentação de Requisitos
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Planejamento e Escopo
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Planejamento e Escopo
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../planejamento/rastreabilidade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rastreabilidade do MVP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../planejamento/atualizacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Processo de Atualização
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Evidências
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Evidências
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3_1" id="__nav_2_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Por Ciclo
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Por Ciclo
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../evidencias/ciclos/ciclo1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Incremento 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../evidencias/ciclos/ciclo2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Incremento 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../evidencias/ciclos/ciclo3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Incremento 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../evidencias/ciclos/ciclo4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Incremento 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../evidencias/analise-dominio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Análise de Domínio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../evidencias/oficina-validacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Oficinas de Validação
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fora do MVP
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Fora do MVP
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../user-stories/fora-do-mvp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visão geral
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../user-stories/us25/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    US25 — Cadastrar projetos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../user-stories/us26/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    US26 — Editar projetos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../user-stories/us27/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    US27 — Remover projetos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../user-stories/us29/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    US29 — Visualizar painel público de projetos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../user-stories/us30/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    US30 — Editar pacotes de ecoturismo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../user-stories/us31/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    US31 — Editar oportunidade de voluntariado
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../user-stories/us32/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    US32 — Gerenciar acesso de gestores
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../user-stories/us33/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    US33 — Editar perfil de voluntário
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../user-stories/us34/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    US34 — Configurar preferências de notificações
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../user-stories/us35/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    US35 — Visualizar alcance das notificações
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../user-stories/us36/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    US36 — Gerenciar notificações
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../user-stories/us37/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    US37 — Responder à solicitação de parceria
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../user-stories/us38/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    US38 — Receber notificações de interesse
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visão do Produto e Projeto
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Visão do Produto e Projeto
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1_cenarioAtual/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1 Cenário Atual do Cliente e do Negócio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2_solucao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2 Solução Proposta
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../3_intervencao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3 Intervenção Social
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../4_estrategias/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4 Estratégias de engenharia de software
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../5_requisitos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5 Engenharia de Requisitos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../6_cronograma/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6 Cronograma e entregas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../7_interacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7 Interação entre Equipe e Cliente
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../8_requisitos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8 Requisitos de Software
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../9_dor_dod/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9 DOR e DOD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 Backlog do Produto
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 Backlog do Produto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#101-backlog-geral" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.1 Backlog Geral
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#102-priorizacao-do-backlog-e-mvp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.2 Priorização do backlog e MVP
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_licoes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 Lições Aprendidas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atas de Reunião
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Atas de Reunião
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_1" id="__nav_4_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unidade 1
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Unidade 1
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../atas-reuniao/unidade-1/24-08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cliente (24/08/2026)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../atas-reuniao/unidade-1/03-09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Equipe (03/09/2026)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../atas-reuniao/unidade-1/06-09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cliente (06/09/2026)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unidade 2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Unidade 2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../atas-reuniao/unidade-2/21-09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cliente (21/09/2026)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../atas-reuniao/unidade-2/28-09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cliente (28/09/2026)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../atas-reuniao/unidade-2/04-10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cliente (04/10/2026)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../atas-reuniao/unidade-2/07-10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Equipe (07/10/2026)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../atas-reuniao/unidade-2/11-10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cliente (11/10/2026)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unidade 3
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Unidade 3
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../atas-reuniao/unidade-3/23-10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Equipe (23/10/2026)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../atas-reuniao/unidade-3/01-11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cliente (01/11/2026)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../atas-reuniao/unidade-3/08-11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cliente (08/11/2026)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../atas-reuniao/unidade-3/15-11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cliente (15/11/2026)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../atas-reuniao/unidade-3/22-11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cliente (22/11/2026)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../atas-reuniao/unidade-3/29-11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cliente (29/11/2026)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Documentação
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Documentação
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../documentacao/glossario/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossário
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../evidencias/classificacao-requisitos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Classificação dos Requisitos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../deploy/homologacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deploy e Ambiente de Homologação
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atividades
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Atividades
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_4_1" id="__nav_5_4_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unidade 2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_4_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Unidade 2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../evidencias/atividade1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atividade 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../evidencias/atividade2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atividade 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../evidencias/atividade3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atividade 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../evidencias/atividade4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atividade 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../videos/entrega-videos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entrega de vídeos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../referencias/referencia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Referências
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#101-backlog-geral" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.1 Backlog Geral
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#102-priorizacao-do-backlog-e-mvp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.2 Priorização do backlog e MVP
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="10-backlog-do-produto">10 BACKLOG DO PRODUTO</h1>
+<p>As regras de negócio desta página referenciam a <a href="../8_requisitos/#82-lista-de-regras-de-negocio">fonte vigente no Catálogo de Requisitos</a>. O <a href="../../planejamento/atualizacao/">Processo de Atualização</a> preserva o histórico das alterações.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Tema do Produto</th>
+<th style="text-align: left;">ID Épico</th>
+<th style="text-align: left;">Nome do Épico</th>
+<th style="text-align: left;">Escopo de Entrega</th>
+<th style="text-align: left;">Histórias no MVP</th>
+<th style="text-align: left;">Histórias Fora do MVP (Backlog Futuro)</th>
+<th style="text-align: left;">Regras de Negócio</th>
+<th style="text-align: left;">Requisitos Não Funcionais</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>T01</strong> — Atendimento e Triagem</td>
+<td style="text-align: left;">EP01</td>
+<td style="text-align: left;">Triagem e direcionamento</td>
+<td style="text-align: left;"><strong>MVP</strong></td>
+<td style="text-align: left;"><a href="../../planejamento/rastreabilidade/#mapa-interativo">US01</a></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;"><a href="../8_requisitos/#rn01">RN01</a></td>
+<td style="text-align: left;">RNF01, RNF07, RNF09</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>T02</strong> — Ecoturismo e Reservas</td>
+<td style="text-align: left;">EP02</td>
+<td style="text-align: left;">Descoberta de pacotes</td>
+<td style="text-align: left;"><strong>MVP</strong></td>
+<td style="text-align: left;"><a href="../../planejamento/rastreabilidade/#mapa-interativo">US02</a>, <a href="../../planejamento/rastreabilidade/#mapa-interativo">US03</a>, <a href="../../planejamento/rastreabilidade/#mapa-interativo">US24</a></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">RNF01, RNF03, RNF07</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>T02</strong> — Ecoturismo e Reservas</td>
+<td style="text-align: left;">EP03</td>
+<td style="text-align: left;">Conta do cliente</td>
+<td style="text-align: left;"><strong>MVP</strong></td>
+<td style="text-align: left;"><a href="../../planejamento/rastreabilidade/#mapa-interativo">US04</a>, <a href="../../planejamento/rastreabilidade/#mapa-interativo">US05</a>, <a href="../../planejamento/rastreabilidade/#mapa-interativo">US06</a>, <a href="../../planejamento/rastreabilidade/#mapa-interativo">US07</a>, <a href="../../planejamento/rastreabilidade/#mapa-interativo">US23</a></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;"><a href="../8_requisitos/#rn02">RN02</a></td>
+<td style="text-align: left;">RNF01, RNF04, RNF08</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>T02</strong> — Ecoturismo e Reservas</td>
+<td style="text-align: left;">EP04</td>
+<td style="text-align: left;">Reserva e pagamento</td>
+<td style="text-align: left;"><strong>MVP</strong></td>
+<td style="text-align: left;"><a href="../../planejamento/rastreabilidade/#mapa-interativo">US08</a>, <a href="../../planejamento/rastreabilidade/#mapa-interativo">US09</a>, <a href="../../planejamento/rastreabilidade/#mapa-interativo">US10</a></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;"><a href="../8_requisitos/#rn03">RN03</a></td>
+<td style="text-align: left;">RNF01, RNF02, RNF04, RNF05, RNF08</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>T02</strong> — Ecoturismo e Reservas</td>
+<td style="text-align: left;">EP05</td>
+<td style="text-align: left;">Gestão de pacotes</td>
+<td style="text-align: left;"><strong>Parcial no MVP</strong></td>
+<td style="text-align: left;"><a href="../../planejamento/rastreabilidade/#mapa-interativo">US11</a>, <a href="../../planejamento/rastreabilidade/#mapa-interativo">US12</a></td>
+<td style="text-align: left;"><a href="../../user-stories/fora-do-mvp/#us30-editar-pacotes-de-ecoturismo">US30</a></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">RNF01, RNF04</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>T03</strong> — Voluntariado</td>
+<td style="text-align: left;">EP06</td>
+<td style="text-align: left;">Conta e perfil do voluntário</td>
+<td style="text-align: left;"><strong>Parcial no MVP</strong></td>
+<td style="text-align: left;"><a href="../../planejamento/rastreabilidade/#mapa-interativo">US15</a>, <a href="../../planejamento/rastreabilidade/#mapa-interativo">US17</a>, <a href="../../planejamento/rastreabilidade/#mapa-interativo">US22</a>, <a href="../../planejamento/rastreabilidade/#mapa-interativo">US23</a></td>
+<td style="text-align: left;"><a href="../../user-stories/fora-do-mvp/#us33-editar-perfil-de-voluntario">US33</a></td>
+<td style="text-align: left;"><a href="../8_requisitos/#rn02">RN02</a></td>
+<td style="text-align: left;">RNF01, RNF04, RNF08</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>T03</strong> — Voluntariado</td>
+<td style="text-align: left;">EP07</td>
+<td style="text-align: left;">Descoberta e candidatura</td>
+<td style="text-align: left;"><strong>MVP</strong></td>
+<td style="text-align: left;"><a href="../../planejamento/rastreabilidade/#mapa-interativo">US14</a>, <a href="../../planejamento/rastreabilidade/#mapa-interativo">US16</a>, <a href="../../planejamento/rastreabilidade/#mapa-interativo">US21</a></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">RNF01, RNF04, RNF07, RNF08</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>T03</strong> — Voluntariado</td>
+<td style="text-align: left;">EP08</td>
+<td style="text-align: left;">Gestão de oportunidades e candidatos</td>
+<td style="text-align: left;"><strong>Parcial no MVP</strong></td>
+<td style="text-align: left;"><a href="../../planejamento/rastreabilidade/#mapa-interativo">US13</a>, <a href="../../planejamento/rastreabilidade/#mapa-interativo">US18</a>, <a href="../../planejamento/rastreabilidade/#mapa-interativo">US28</a></td>
+<td style="text-align: left;"><a href="../../user-stories/fora-do-mvp/#us31-editar-oportunidade-de-voluntariado">US31</a></td>
+<td style="text-align: left;"><a href="../8_requisitos/#rn04">RN04</a></td>
+<td style="text-align: left;">RNF01, RNF04, RNF08</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>T03</strong> — Voluntariado</td>
+<td style="text-align: left;">EP12</td>
+<td style="text-align: left;">Gestão de acesso administrativo</td>
+<td style="text-align: left;"><strong>Fora do MVP</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;"><a href="../../user-stories/fora-do-mvp/#us32-gerenciar-acesso-de-gestores">US32</a></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">RNF04</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>T04</strong> — Parcerias Institucionais</td>
+<td style="text-align: left;">EP09</td>
+<td style="text-align: left;">Solicitação e análise de parcerias</td>
+<td style="text-align: left;"><strong>Parcial no MVP</strong></td>
+<td style="text-align: left;"><a href="../../planejamento/rastreabilidade/#mapa-interativo">US19</a>, <a href="../../planejamento/rastreabilidade/#mapa-interativo">US20</a></td>
+<td style="text-align: left;"><a href="../../user-stories/fora-do-mvp/#us37-responder-a-solicitacao-de-parceria">US37</a></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">RNF01, RNF04, RNF07, RNF08</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>T05</strong> — Gestão e Transparência de Projetos</td>
+<td style="text-align: left;">EP10</td>
+<td style="text-align: left;">Gestão de projetos</td>
+<td style="text-align: left;"><strong>Fora do MVP</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;"><a href="../../user-stories/fora-do-mvp/#us25-cadastrar-projetos">US25</a>, <a href="../../user-stories/fora-do-mvp/#us26-editar-projetos">US26</a>, <a href="../../user-stories/fora-do-mvp/#us27-remover-projetos">US27</a></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">RNF01, RNF03, RNF04</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>T05</strong> — Gestão e Transparência de Projetos</td>
+<td style="text-align: left;">EP11</td>
+<td style="text-align: left;">Transparência e impacto dos projetos</td>
+<td style="text-align: left;"><strong>Fora do MVP</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;"><a href="../../user-stories/fora-do-mvp/#us29-visualizar-painel-publico-de-projetos">US29</a></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">RNF01, RNF03, RNF07</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>T06</strong> — Notificações e Engajamento</td>
+<td style="text-align: left;">EP13</td>
+<td style="text-align: left;">Preferências de notificações</td>
+<td style="text-align: left;"><strong>Fora do MVP</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;"><a href="../../user-stories/fora-do-mvp/#us34-configurar-preferencias-de-notificacoes">US34</a></td>
+<td style="text-align: left;"><a href="../8_requisitos/#rn05">RN05</a></td>
+<td style="text-align: left;">RNF01, RNF04</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>T06</strong> — Notificações e Engajamento</td>
+<td style="text-align: left;">EP14</td>
+<td style="text-align: left;">Gestão e monitoramento de notificações</td>
+<td style="text-align: left;"><strong>Fora do MVP</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;"><a href="../../user-stories/fora-do-mvp/#us35-visualizar-alcance-das-notificacoes">US35</a>, <a href="../../user-stories/fora-do-mvp/#us36-gerenciar-notificacoes">US36</a></td>
+<td style="text-align: left;"><a href="../8_requisitos/#rn05">RN05</a></td>
+<td style="text-align: left;">RNF01, RNF04</td>
+</tr>
+</tbody>
+</table>
+<h2 id="101-backlog-geral">10.1 Backlog Geral</h2>
+<p>O backlog geral reúne as funcionalidades, regras de negócio e requisitos de qualidade planejados para a plataforma do IBRADA. Ele representa o escopo conhecido do produto e possui caráter evolutivo: seus itens podem ser detalhados, divididos, reordenados ou revistos conforme novos aprendizados, validações com os stakeholders e restrições técnicas sejam identificados.</p>
+<p>Os itens do backlog foram originados a partir das características de produto, dos objetivos específicos e dos valores de negócio definidos no <a href="../2_solucao/">Documento de Visão</a>. Suas descrições completas e relações de rastreabilidade estão disponíveis no <a href="../8_requisitos/">Catálogo de Requisitos</a>. Nesta seção, o backlog é apresentado de maneira consolidada; sua avaliação, priorização e o recorte do Produto Mínimo Viável (MVP) são apresentados na Seção 10.2.</p>
+<h3 id="1011-composicao-e-rastreabilidade-do-backlog">10.1.1 Composição e rastreabilidade do backlog</h3>
+<p>O backlog contém elementos de diferentes naturezas, que devem permanecer relacionados sem serem tratados como equivalentes; a legenda se encontra no <a href="../../documentacao/glossario/">glossário</a>.</p>
+<p>A rastreabilidade do MVP é detalhada na página <a href="../../planejamento/rastreabilidade/">Rastreabilidade</a> (<em>Planejamento e Escopo</em>), e cada <a href="../../user-stories/us01/">User Story</a> aponta para os itens já existentes nesta documentação em vez de repeti-los. Os vínculos seguem três níveis, do mais estratégico ao mais próximo da implementação:</p>
+<table>
+<thead>
+<tr>
+<th>Nível do backlog</th>
+<th>Relaciona-se com</th>
+<th>Como se lê</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tema</strong></td>
+<td><strong>Objetivo Específico (OE)</strong></td>
+<td>Cada tema contribui principalmente para o OE da característica de produto que o originou (<a href="../2_solucao/#22-objetivos-especificos-oe-do-produto">2.2</a>).</td>
+</tr>
+<tr>
+<td><strong>Épico</strong></td>
+<td><strong>Característica de Produto (CP)</strong></td>
+<td>Cada épico detalha uma característica de produto (<a href="../2_solucao/#23-caracteristicas-de-produto-mapeadas-com-os-objetivos-especificos-do-produto">2.3</a>).</td>
+</tr>
+<tr>
+<td><strong>User Story</strong></td>
+<td><strong>Requisito Funcional (RF)</strong></td>
+<td>Cada história declara o RF de origem (<a href="../8_requisitos/#81-lista-de-requisitos-funcionais">8.1</a>) e possui critérios de aceitação próprios.</td>
+</tr>
+</tbody>
+</table>
+<p>As regras de negócio (RN) e os requisitos não funcionais (RNF) estão ligados às características de produto no catálogo (<a href="../8_requisitos/#82-lista-de-regras-de-negocio">8.2</a> e <a href="../8_requisitos/#83-lista-de-requisitos-nao-funcionais">8.3</a>) e chegam às histórias por meio do épico a que pertencem, conforme a tabela no início deste documento.</p>
+<div class="highlight"><pre><span></span><code>Objetivo Específico (OE)  &lt;-  Tema
+Característica (CP)       &lt;-  Épico
+Requisito Funcional (RF)  &lt;-  User Story  -&gt;  Critérios de Aceitação
+RN e RNF                  &lt;-  CP e Épico
+</code></pre></div>
+<h3 id="1012-escolha-do-backlog">10.1.2 Escolha do backlog</h3>
+<p>Como complemento à prototipação evolutiva do RAD e ao caráter ágil da abordagem híbrida adotada, os itens priorizados são refinados progressivamente em temas, épicos e histórias de usuário.</p>
+<ul>
+<li><strong>Tema:</strong> representa uma área estratégica de valor e utiliza como referência as características de produto.</li>
+<li><strong>Épico:</strong> representa um resultado amplo de usuário ou de negócio, ainda grande demais para ser implementado diretamente em uma única iteração.</li>
+<li><strong>User Story:</strong> representa uma entrega pequena, implementável e testável, escrita preferencialmente no formato: <code>Como &lt;usuário&gt;, quero &lt;objetivo&gt;, para &lt;benefício ou valor&gt;</code>.</li>
+<li><strong>Critérios de Aceitação:</strong> definem as condições objetivas que devem ser atendidas para que uma história seja considerada aceita.</li>
+</ul>
+<p>Os itens mais próximos do desenvolvimento recebem maior nível de detalhamento, enquanto itens planejados para horizontes posteriores podem permanecer inicialmente como requisitos ou épicos. Esse refinamento progressivo evita detalhamento antecipado desnecessário e permite incorporar feedback dos stakeholders ao backlog.</p>
+<p>As histórias de usuário devem explicitar valor para o usuário ou para a organização e ser verificadas quanto à independência, negociabilidade, valor, estimabilidade, tamanho e testabilidade. As regras de negócio e os requisitos não funcionais aplicáveis devem ser registrados junto às histórias ou aos seus critérios de aceitação.</p>
+<p>As políticas de entrada e saída do fluxo de desenvolvimento são mantidas separadamente:</p>
+<ul>
+<li>a <strong>Definition of Ready (DoR)</strong> estabelece as condições mínimas para que uma história possa ser planejada e implementada;</li>
+<li>a <strong>Definition of Done (DoD)</strong> estabelece as condições comuns para que um incremento seja considerado concluído.</li>
+</ul>
+<p>Essa separação evita utilizar a DoR ou a DoD como substitutas dos critérios de aceitação específicos de cada história.</p>
+<h2 id="102-priorizacao-do-backlog-e-mvp">10.2 Priorização do backlog e MVP</h2>
+<div class="admonition info">
+<p class="admonition-title">Situação do MVP</p>
+<p>O que foi efetivamente integrado e demonstrado em cada momento está em <a href="../../planejamento/rastreabilidade/#situacao-do-mvp">Situação do MVP</a>.</p>
+</div>
+<h3 id="1021-criterios-usados">10.2.1 Critérios usados</h3>
+<p>A prioridade não é definida pelo checklist de qualidade. O checklist apenas verifica se o requisito está claro, completo, testável e rastreável. Depois dessa inspeção, a equipe registra a decisão na tabela de critérios e no histórico do backlog, considerando valor de negócio, frequência de uso, esforço técnico, dependências, riscos e necessidade para o MVP. A decisão recebe a justificativa, a data e os responsáveis pela avaliação; quando alterar escopo ou regra de negócio, também é validada e registrada com o representante do IBRADA. Requisitos que não passam no checklist permanecem em refinamento e não são priorizados para implementação.</p>
+<p>Para a priorização do backlog avaliamos cada requisito funcional nos seguintes critérios: </p>
+<ul>
+<li><strong>Valor de Negócio</strong>: (0,4 x <strong>MoSCoW</strong>) +  (0,6 x <strong>Frequência de uso</strong>)</li>
+</ul>
+<p>Usamos dois critérios para definir o valor de negócio que recebem valores de acordo com a sua especificação, o primeiro é o MosCow que é classificado como:</p>
+<table>
+<thead>
+<tr>
+<th>Pontuação</th>
+<th>Classificação</th>
+<th>Interpretação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>4</strong></td>
+<td>Must have</td>
+<td>Requisito indispensável para atender uma necessidade central do IBRADA, viabilizar um fluxo principal do produto, atender obrigação relevante ou permitir o funcionamento de outras funcionalidades.</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td>Should have</td>
+<td>Requisito importante e com impacto significativo, mas cuja ausência temporária não impede o funcionamento dos principais fluxos do produto.</td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td>Could have</td>
+<td>Requisito que agrega valor à solução, porém pode ser implementado posteriormente sem comprometer os objetivos principais da primeira versão.</td>
+</tr>
+<tr>
+<td><strong>1</strong></td>
+<td>Won't have now</td>
+<td>Requisito de baixo valor para o momento atual, podendo ser planejado para versões futuras sem impacto relevante sobre o funcionamento inicial da solução.</td>
+</tr>
+</tbody>
+</table>
+<p>E o segundo é a frequencia de uso:</p>
+<table>
+<thead>
+<tr>
+<th>Pontuação</th>
+<th>Interpretação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>4</strong></td>
+<td>diariamente/semanalmente</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td>mensalmente</td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td>semestralmente</td>
+</tr>
+<tr>
+<td><strong>1</strong></td>
+<td>anualmente</td>
+</tr>
+</tbody>
+</table>
+<p>O peso maior na frequencia foca em entregar ao cliente um produto inicial que cubra as principais funcionalidades que ele deseja e usa mais no seu contexto inicial.</p>
+<p>Para os requisitos não funcionais o valor de negócio leva em consideração apenas o contexto do projeto.</p>
+<ul>
+<li><strong>Esforço técnico</strong>: (Esforço + Complexidade + Lacuna de capacidade) / 3</li>
+</ul>
+<p>A avaliação técnica tanto dos funcionais quanto dos não funcionais foi realizada pela equipe do projeto considerando três critérios: <strong>esforço necessário para implementação</strong>, <strong>complexidade técnica</strong> e <strong>lacuna de capacidade da equipe</strong>.</p>
+<blockquote>
+<p>Utilizamos formulários onlines para capturar esses dados.</p>
+</blockquote>
+<p>Cada critério foi avaliado em uma escala de <strong>1 a 4</strong>, orientada de modo que valores maiores representem maior dificuldade para implementação.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:3"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><input id="__tabbed_1_3" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">Esforço de implementação</label><label for="__tabbed_1_2">Complexidade técnica</label><label for="__tabbed_1_3">Capacidade da equipe</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<table>
+<thead>
+<tr>
+<th>Pontuação</th>
+<th>Interpretação</th>
+<th>Descrição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1</strong></td>
+<td>Esforço baixo</td>
+<td>Até 2 horas</td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td>Esforço moderado</td>
+<td>Entre 2 e 6 horas</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td>Esforço alto</td>
+<td>Entre 6 e 12 horas</td>
+</tr>
+<tr>
+<td><strong>4</strong></td>
+<td>Esforço muito alto</td>
+<td>Mais de 12 horas</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="tabbed-block">
+<table>
+<thead>
+<tr>
+<th>Pontuação</th>
+<th>Interpretação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1</strong></td>
+<td>Utiliza solução conhecida, com poucas dependências</td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td>Exige alguma investigação ou integração</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td>Possui várias dependências ou incertezas técnicas</td>
+</tr>
+<tr>
+<td><strong>4</strong></td>
+<td>Apresenta elevada incerteza, integração crítica ou tecnologia não dominada</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="tabbed-block">
+<table>
+<thead>
+<tr>
+<th>Pontuação</th>
+<th>Interpretação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1</strong></td>
+<td>A equipe domina plenamente os conhecimentos necessários</td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td>A equipe possui conhecimento suficiente, com pouca aprendizagem adicional</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td>A equipe precisa desenvolver conhecimentos relevantes</td>
+</tr>
+<tr>
+<td><strong>4</strong></td>
+<td>A equipe ainda não possui os conhecimentos ou recursos necessários</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<p><a href="../../evidencias/classificacao-requisitos/">Tabelas com todos os valores detalhados antes de calcular as médias</a></p>
+<!--
+### 10.2.2 Tabela de critérios
+
+Após todos os calculos, a tabela final ficou assim:
+
+> Para visualizar o que cada requisito é consultar o catálogo de requisitos no [8. Requisitos de Software](../documento-visao/8_requisitos.md)
+
+| ID | Relação | Avaliação MoSCoW | Avaliação Frequência de Uso | Esforço Técnico |
+| --- | --- | --- | --- | --- |
+| [RF01](8_requisitos.md#rf01) | [CP1](2_solucao.md#cp1) | 3 | 2 | 2,17 |
+| [RF02](8_requisitos.md#rf02) | [CP1](2_solucao.md#cp1) | 3 | 2 | 1,67 |
+| [RF03](8_requisitos.md#rf03) | [CP1](2_solucao.md#cp1) | 3 | 1 | 1,50 |
+| [RF04](8_requisitos.md#rf04) | [CP1](2_solucao.md#cp1) | 4 | 4 | 2,89 |
+| [RF05](8_requisitos.md#rf05) | [CP2](2_solucao.md#cp2) | 4 | 4 | 1,83 |
+| [RF06](8_requisitos.md#rf06)| [CP3](2_solucao.md#cp3) | 4 | 3 | 1,78 |
+| [RF07](8_requisitos.md#rf07) | [CP3](2_solucao.md#cp3) | 3 | 3 | 1,61 |
+| [RF08](8_requisitos.md#rf08) | [CP3](2_solucao.md#cp3) | 4 | 4 | 1,72 |
+| [RF09](8_requisitos.md#rf09) | [CP3](2_solucao.md#cp3) | 4 | 3 | 1,50 |
+| [RF10](8_requisitos.md#rf10) | [CP3](2_solucao.md#cp3) | 4 | 4 | 2,06 |
+| [RF11](8_requisitos.md#rf11) | [CP3](2_solucao.md#cp3) | 4 | 4 | 1,50 |
+| [RF12](8_requisitos.md#rf12) | [CP3](2_solucao.md#cp3) | 4 | 4 | 2,22 |
+| [RF13](8_requisitos.md#rf13) | [CP3](2_solucao.md#cp3) | 4 | 4 | 1,72 |
+| [RF14](8_requisitos.md#rf14) | [CP3](2_solucao.md#cp3) | 4 | 4 | 3,39 |
+| [RF15](8_requisitos.md#rf15) | [CP3](2_solucao.md#cp3) | 3 | 3 | 1,67 |
+| [RF16](8_requisitos.md#rf16) | [CP3](2_solucao.md#cp3) | 2 | 2 | 1,56 |
+| [RF17](8_requisitos.md#rf17) | [CP3](2_solucao.md#cp3) | 4 | 4 | 1,61 |
+| [RF18](8_requisitos.md#rf18) | [CP4](2_solucao.md#cp4) | 4 | 3 | 2,06 |
+| [RF19](8_requisitos.md#rf19) | [CP4](2_solucao.md#cp4) | 4 | 2 | 1,61 |
+| [RF20](8_requisitos.md#rf20) | [CP4](2_solucao.md#cp4) | 4 | 2 | 2,22 |
+| [RF21](8_requisitos.md#rf21) | [CP4](2_solucao.md#cp4) | 4 | 4 | 1,44 |
+| [RF22](8_requisitos.md#rf22) | [CP4](2_solucao.md#cp4) | 4 | 3 | 1,50 |
+| [RF23](8_requisitos.md#rf23) | [CP4](2_solucao.md#cp4) | 4 | 4 | 1,89 |
+| [RF24](8_requisitos.md#rf24) | [CP4](2_solucao.md#cp4) | 4 | 2 | 1,39 |
+| [RF25](8_requisitos.md#rf25) | [CP4](2_solucao.md#cp4) | 4 | 4 | 1,72 |
+| [RF26](8_requisitos.md#rf26) | [CP4](2_solucao.md#cp4) | 4 | 4 | 2,00 |
+| [RF27](8_requisitos.md#rf27) | [CP4](2_solucao.md#cp4) | 4 | 4 | 1,39 |
+| [RF28](8_requisitos.md#rf28) | [CP4](2_solucao.md#cp4) | 4 | 4 | 1,94 |
+| [RF29](8_requisitos.md#rf29) | [CP4](2_solucao.md#cp4) | 4 | 4 | 1,44 |
+| [RF30](8_requisitos.md#rf30) | [CP5](2_solucao.md#cp5) | 3 | 2 | 2,11 |
+| [RF31](8_requisitos.md#rf31) | [CP5](2_solucao.md#cp5) | 3 | 2 | 2,33 |
+| [RF32](8_requisitos.md#rf32) | [CP5](2_solucao.md#cp5) | 2 | 3 | 1,94 |
+| [RF33](8_requisitos.md#rf33) | [CP6](2_solucao.md#cp6) | 4 | 4 | 1,56 |
+| [RF34](8_requisitos.md#rf34) | [CP6](2_solucao.md#cp6) | 4 | 4 | 1,61 |
+| [RF35](8_requisitos.md#rf35) | [CP6](2_solucao.md#cp6) | 2 | 2 | 1,78 |
+| [RF36](8_requisitos.md#rf36) | [CP3](2_solucao.md#cp3) | 3 | 3 | 1,61 |
+| [RF37](8_requisitos.md#rf37) | [CP5](2_solucao.md#cp3) | 2 | 3 | 2,11 |
+| RNF01 | Transversal — todas as CPs | 4 |-| 2 |
+| RNF02 | CP3 | 4 |-| 3 |
+| RNF03 | CP1 e CP3 | 4 |-| 2 |
+| RNF04 | Transversal — CP1, CP3, CP4 e CP6 | 4 |-| 2 |
+| RNF05 | CP3 | 4 |-| 3 |
+| RNF06 | CP1, CP3 e CP5 | 3 |-| 3 |
+| RNF07 | Transversal — todas as CPs | 4 |-| 2 |
+| RNF08 | CP3, CP4 e CP6 | 4 |-| 2 |
+| RNF09 | CP2 | 4 |-| 2 |
+| RNF10 | Transversal — todas as CPs | 3 |-| 3 |
+
+-->
+
+<h3 id="1022-matriz-4-x-4">10.2.2 Matriz 4 x 4</h3>
+<p><img alt="Matriz 4x4 de valor de negócio e esforço técnico" src="../../assets/matriz4x4.png" /></p>
+<!-- [Abrir a matriz no Figma](https://www.figma.com/board/Onc9sxunGlXpjNQXJqnAMF/Matriz-de-prioridade?node-id=0-1&t=Dq32iZJOkZ0Vwe6r-1) -->
+
+<p>Última atualização da imagem em 05/11/2026.</p>
+<p><strong>Legenda</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Valor</th>
+<th>Valor de negócio (eixo vertical, avaliado com o cliente)</th>
+<th>Esforço técnico (eixo horizontal, avaliado pela equipe)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">4</td>
+<td>Muito alto</td>
+<td>Muito alto</td>
+</tr>
+<tr>
+<td style="text-align: center;">3</td>
+<td>Alto</td>
+<td>Alto</td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td>Moderado</td>
+<td>Moderado</td>
+</tr>
+<tr>
+<td style="text-align: center;">1</td>
+<td>Baixo</td>
+<td>Baixo</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Regra de Conversão dos Valores Decimais</strong></p>
+<p>Para posicionar os valores contínuos calculados na Seção 10.2.2 nos quatro níveis discretos da matriz (<code>1</code> a <code>4</code>), adotam-se as seguintes regras de conversão:</p>
+<ul>
+<li><strong>Valor de Negócio (eixo vertical):</strong> aplica-se o <strong>truncamento da parte decimal (arredondamento para baixo)</strong>, mantendo a parte inteira do resultado (<code>[1,0 ; 2,0)</code> → <code>1</code>; <code>[2,0 ; 3,0)</code> → <code>2</code>; <code>[3,0 ; 4,0)</code> → <code>3</code>; <code>4,0</code> → <code>4</code>). Dessa forma, pontuações como <code>1,8</code> (<code>RF03</code>) são posicionadas na linha <code>1</code>; <code>2,4</code> (<code>RF01</code>, <code>RF02</code>, <code>RF30</code>, <code>RF31</code>), <code>2,6</code> (<code>RF32</code>) e <code>2,8</code> (<code>RF19</code>, <code>RF20</code>, <code>RF24</code>) na linha <code>2</code>; e <code>3,4</code> (<code>RF06</code>, <code>RF09</code>, <code>RF18</code>, <code>RF22</code>) na linha <code>3</code>.</li>
+<li><strong>Esforço Técnico (eixo horizontal):</strong> aplica-se o <strong>arredondamento padrão para o inteiro mais próximo</strong> (a partir de <code>,50</code> arredonda-se para cima: <code>&lt; 1,50</code> → <code>1</code>; <code>1,50</code> a <code>2,49</code> → <code>2</code>; <code>2,50</code> a <code>3,49</code> → <code>3</code>; <code>≥ 3,50</code> → <code>4</code>). Assim, médias como <code>1,39</code> e <code>1,44</code> (<code>RF21</code>, <code>RF24</code>, <code>RF27</code>, <code>RF29</code>) ficam na coluna <code>1</code>; <code>1,50</code> (<code>RF03</code>, <code>RF09</code>, <code>RF11</code>, <code>RF22</code>) e <code>1,56</code> (<code>RF16</code>, <code>RF33</code>) ficam na coluna <code>2</code>; e <code>2,89</code> (<code>RF04</code>) e <code>3,39</code> (<code>RF14</code>) ficam na coluna <code>3</code>.</li>
+</ul>
+<p><strong>Transição de Requisitos para User Stories</strong></p>
+<p>Para alinhar a ferramenta de priorização ao backlog de desenvolvimento ágil, os elementos posicionados na matriz são as <strong>User Stories (US)</strong>. Como o planejamento do IBRADA-NET estabeleceu uma relação direta de rastreabilidade (1 para 1) entre os Requisitos Funcionais (RF) e as histórias de usuário correspondentes, as histórias representadas reutilizam as avaliações registradas de seus RFs de origem. A US24/RF36 é uma exceção: o compartilhamento estava incluído na avaliação anterior de RF07 e ainda não tem avaliação separada. A US24 permanece no MVP conforme o backlog, embora não apareça na imagem; sua posição dependerá de refinamento pela equipe, sem duplicação automática de esforço ou atribuição presumida de pontuação.</p>
+<p>Os Requisitos Não Funcionais (RNF) foram removidos da visualização isolada na matriz. Eles não deixaram de existir, mas mudaram de lugar: a complexidade e as restrições impostas por eles agora compõem os <strong>Critérios de Aceite</strong> e as validações técnicas dentro das próprias User Stories que eles impactam.</p>
+<p><strong>Definição do Escopo do MVP</strong></p>
+<p>As histórias destacadas em rosa representam os itens selecionados para a primeira entrega do produto (MVP). A estratégia de seleção focou majoritariamente no <strong>quadrante superior esquerdo</strong>, que concentra as funcionalidades de maior valor imediato para o IBRADA com o menor esforço de implementação técnico.</p>
+<p>A principal exceção a essa regra geométrica foi a <strong>US10 referente ao pagamento online (originada do RF14)</strong>. Embora o esforço técnico de integrar a API de terceiros a posicione mais à direita na matriz, viabilizar a transação financeira é um pilar imprescindível para o negócio operar na primeira entrega, justificando sua inclusão obrigatória no MVP.</p>
+<p><strong>Exceções por Dependência ou Obrigação (Impacto do Peso da Frequência de Uso)</strong></p>
+<p>Como a fórmula de Valor de Negócio atribui peso maior à frequência de uso (<code>0,4 × MoSCoW + 0,6 × Frequência</code>), requisitos classificados como <em>Must have</em> (<code>MoSCoW = 4</code>) mas de uso pouco frequente (<code>Frequência = 2</code>) obtiveram pontuação consolidada <code>2,8</code>, sendo posicionados na faixa <code>2 — Moderado</code> da matriz e ficando fora do recorte automático do MVP. A conferência desses itens em relação aos fluxos selecionados identificou as seguintes exceções e tratamentos obrigatórios:</p>
+<ul>
+<li><strong><a href="../8_requisitos/#rf20">RF20</a> / <a href="../../user-stories/us32/">US32</a> — Gerenciar papel de gestor (Dependência operacional e de segurança — RNF04):</strong> Os fluxos administrativos do MVP (US11, US12, US13, US18 e US20) e a regra de controle de acesso (<a href="../8_requisitos/#rnf04">RNF04</a>) dependem da existência prévia de usuários autenticados com papel de Gestor. Embora a interface gráfica de gerenciamento dinâmico de gestores (US32) permaneça fora do MVP, essa dependência é suprida obrigatoriamente na primeira entrega por meio do <strong>provisionamento inicial das contas de gestores via script de carga/migração (<em>Database Seeding / Migrations</em>)</strong>, com troca obrigatória de senha no primeiro acesso (conforme decisão registrada em <a href="../../user-stories/fora-do-mvp/#registro-de-decisao-tecnica-e-provisionamento-inicial-do-acesso-de-gestor-mvp">User Stories fora do MVP</a>).</li>
+<li><strong><a href="../8_requisitos/#rf24">RF24</a> / <a href="../../user-stories/us33/">US33</a> — Editar perfil do voluntário (Obrigação legal LGPD e consistência de EP06):</strong> Apesar de possuir <code>MoSCoW = 4</code> e baixo esforço técnico (<code>1,39</code>), foi rebaixado pela frequência semestral (<code>2</code>), enquanto o equivalente para clientes (<a href="../8_requisitos/#rf09">RF09</a> / US05) entrou no MVP por ter frequência mensal (<code>3</code>). Considerando a obrigação legal de permitir a retificação de dados pessoais pelo titular (LGPD / <a href="../8_requisitos/#rnf08">RNF08</a>) e a necessidade de manter habilidades e disponibilidade atualizadas para candidaturas (US16), registra-se a dependência: enquanto a interface própria de edição (US33) não for entregue, o IBRADA deve assegurar canal administrativo de atendimento para atualização ou retificação cadastral dos voluntários.</li>
+<li><strong><a href="../8_requisitos/#rf19">RF19</a> / <a href="../../user-stories/us31/">US31</a> — Editar oportunidades de voluntariado (Dependência de manutenção de EP08):</strong> Classificado com <code>MoSCoW = 4</code> e esforço <code>1,61</code>, também foi rebaixado pela frequência (<code>2</code>). No MVP, o fluxo mínimo é viabilizado pelo cadastro inicial (<a href="../8_requisitos/#rf18">RF18</a> / US13) e visualização de candidatos (US18), assumindo-se a restrição operacional de que eventuais correções em oportunidades já publicadas exigirão ajuste administrativo ou novo cadastro até a entrega de US31.</li>
+<li><strong><a href="../8_requisitos/#rf01">RF01</a> / <a href="../../user-stories/us25/">US25</a> — Cadastrar projetos como pré-requisito de <a href="../8_requisitos/#rf18">RF18</a> / <a href="../../user-stories/us13/">US13</a> (Dependência estrutural entre T03 e T05):</strong> Embora o módulo de Gestão e Transparência de Projetos (T05 — <code>RF01</code> a <code>RF04</code>) tenha sido adiado para fora do MVP (<code>RF01</code> com <code>MoSCoW = 3</code> e <code>Frequência = 2</code>), o requisito <code>RF18</code> (e sua visualização em <code>RF22</code> / US14) exige que toda oportunidade de voluntariado possua um projeto associado. Para sustentar esse fluxo no MVP sem antecipar o épico EP10, <strong>o sistema operará com uma lista de projetos previamente preparados via carga inicial no banco de dados (<em>Database Seeding / Migrations</em>)</strong>. Como <strong>limites explícitos</strong> dessa escolha: (I) os gestores não poderão criar, editar ou remover projetos pela interface durante o MVP (funcionalidades restritas a US25, US26 e US27); (II) apenas os projetos pré-cadastrados na carga inicial estarão disponíveis para vínculo em novas oportunidades; e (III) qualquer inclusão ou ajuste na lista de projetos durante o MVP dependerá de atualização técnica via script/migração até a entrega do módulo T05.</li>
+</ul>
+<p>Os demais requisitos fora do MVP com baixa frequência de uso pertencem a módulos postergados (T05 — Gestão e Transparência de Projetos, ressalvada a carga inicial acima para sustentar <code>RF18</code>, e T06 — Notificações e Engajamento) ou possuem <code>MoSCoW = 2</code> com fluxos mínimos já sustentados no MVP (<a href="../8_requisitos/#rf16">RF16</a> mitigado pelo controle de disponibilidade em <a href="../8_requisitos/#rf17">RF17</a>/US12, e <a href="../8_requisitos/#rf35">RF35</a> atendido por contato externo a partir dos dados visualizados em US20), não configurando bloqueio aos fluxos selecionados.</p>
+<p><strong>Tratamento dos Requisitos Não Funcionais (RNF) no Recorte do MVP</strong></p>
+<p>Como os RNFs não são posicionados individualmente na matriz 4 × 4 (Seção 10.2.3), registra-se explicitamente abaixo quais condições de qualidade são exigidas já na primeira entrega (em consonância com a tabela de épicos do backlog e a <a href="../../atas-reuniao/unidade-2/11-10/">ata de 11/10/2026</a>, referenciada em <a href="../8_requisitos/#84-rastreabilidade">8.4 Matriz de Rastreabilidade</a>) e quais ficam para evolução posterior:</p>
+<table>
+<thead>
+<tr>
+<th>RNF</th>
+<th>Requisito</th>
+<th>Status no MVP</th>
+<th>Escopo de aplicação / Condição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../8_requisitos/#rnf01">RNF01</a></td>
+<td>Responsividade da interface</td>
+<td><strong>Exigido no MVP (Obrigatório)</strong></td>
+<td>Aplicável transversalmente a todas as telas dos épicos do MVP (<code>EP01</code> a <code>EP09</code>).</td>
+</tr>
+<tr>
+<td><a href="../8_requisitos/#rnf02">RNF02</a></td>
+<td>Integridade transacional</td>
+<td><strong>Exigido no MVP (Associado)</strong></td>
+<td>Aplicável ao fluxo de reserva e pagamento (<code>EP04</code> — <code>US08</code> a <code>US10</code>), garantindo transações ACID e prevenção de <em>overbooking</em>.</td>
+</tr>
+<tr>
+<td><a href="../8_requisitos/#rnf03">RNF03</a></td>
+<td>Desempenho do catálogo</td>
+<td><strong>Exigido no MVP (Parcial / Associado)</strong></td>
+<td>Exigido no MVP para o catálogo de pacotes de ecoturismo (<code>EP02</code> — <code>US02</code>); a parcela referente às listagens públicas de projetos acompanha a evolução de <code>T05</code>.</td>
+</tr>
+<tr>
+<td><a href="../8_requisitos/#rnf04">RNF04</a></td>
+<td>Autenticação e autorização</td>
+<td><strong>Exigido no MVP (Obrigatório)</strong></td>
+<td>Exigido nas rotas autenticadas e administrativas do MVP (<code>EP03</code>, <code>EP05</code>, <code>EP06</code>, <code>EP07</code>, <code>EP08</code> e <code>EP09</code>), negando acesso sem papel de Gestor e registrando tentativas indevidas.</td>
+</tr>
+<tr>
+<td><a href="../8_requisitos/#rnf05">RNF05</a></td>
+<td>Integração Externa</td>
+<td><strong>Exigido no MVP (Associado)</strong></td>
+<td>Aplicável ao pagamento online (<code>EP04</code> — <code>US10</code>), garantindo processamento idempotente de <em>webhooks</em> e atualização do status da reserva.</td>
+</tr>
+<tr>
+<td><a href="../8_requisitos/#rnf06">RNF06</a></td>
+<td>Capacidade e desempenho sob carga</td>
+<td><strong>Para evolução (Pós-MVP)</strong></td>
+<td>Suporte formal a 200 usuários simultâneos e testes de carga dedicados em homologação postergados para ciclos de evolução, conforme o crescimento de uso e decisão da ata de 11/10.</td>
+</tr>
+<tr>
+<td><a href="../8_requisitos/#rnf07">RNF07</a></td>
+<td>Disponibilidade do sistema</td>
+<td><strong>Exigido no MVP (Obrigatório)</strong></td>
+<td>Exigido nas áreas públicas do MVP (<code>EP01</code>, <code>EP02</code>, <code>EP07</code> e <code>EP09</code>), com disponibilidade mínima de 98%.</td>
+</tr>
+<tr>
+<td><a href="../8_requisitos/#rnf08">RNF08</a></td>
+<td>Proteção de dados pessoais e credenciais (LGPD)</td>
+<td><strong>Exigido no MVP (Obrigatório)</strong></td>
+<td>Exigido em todos os fluxos com coleta de dados pessoais e credenciais (<code>EP03</code>, <code>EP04</code>, <code>EP06</code>, <code>EP07</code>, <code>EP08</code> e <code>EP09</code>), com HTTPS/TLS e <em>hash</em> seguro de senhas.</td>
+</tr>
+<tr>
+<td><a href="../8_requisitos/#rnf09">RNF09</a></td>
+<td>Usabilidade do formulário de triagem</td>
+<td><strong>Exigido no MVP (Associado)</strong></td>
+<td>Exigido no fluxo inicial de triagem (<code>EP01</code> — <code>US01</code>), garantindo conclusão sem criação de conta.</td>
+</tr>
+<tr>
+<td><a href="../8_requisitos/#rnf10">RNF10</a></td>
+<td>Compatibilidade entre navegadores</td>
+<td><strong>Para evolução (Pós-MVP)</strong></td>
+<td>Validação formal de paridade visual e funcional nas duas últimas versões de Chrome, Firefox, Safari e Edge postergada para pós-MVP, conforme ata de 11/10.</td>
+</tr>
+</tbody>
+</table>
+<!--
+Após a consolidação das avaliações de valor de negócio e esforço técnico, os requisitos funcionais foram posicionados em uma matriz **4 × 4**, permitindo visualizar conjuntamente a importância de cada requisito para o negócio e o esforço necessário para sua implementação.
+
+Para o posicionamento no eixo horizontal, o esforço técnico consolidado foi convertido para a escala de 1 a 4 conforme o valor obtido na avaliação técnica:
+
+O eixo vertical representa o **valor de negócio**, avaliado junto ao cliente, enquanto o eixo horizontal representa o **esforço técnico**, avaliado pela equipe.
+
+| **Valor de negócio ↓ / Esforço técnico →** | **1 — Baixo** | **2 — Moderado** | **3 — Alto** | **4 — Muito alto** |
+| --- | --- | --- | --- | --- |
+| **4 — Muito alto** | **RF21, RF27, RF29** | **RF05, RF08, RF10, RF11, RF12, RF13, RF17, RF23, RF25, RF26, RF28, RF33, RF34, RNF01, RNF03, RNF04, RNF07, RNF08, RNF09** | RF04, **RF14**, **RNF02, RNF05** | — |
+| **3 — Alto** |  — | **RF06, RF07, RF09, RF15, RF18, RF22** | RNF06, RNF10 | — |
+| **2 — Moderado** | RF24 | RF30, RF02, RF16, RF19, RF20, RF31, RF32, RF35, RF01 |  — | — |
+| **1 — Baixo** | — | RF03 | — | — |
+
+*Matriz 4x4, em negrito são os que entrarão no MVP*
+
+
+
+> Em rosa são os que posteriormente entraram no MVP do produto.
+
+> A imagem abaixo serve para controle de versão (última atualização 12/10/2026)
+![matriz](../assets/matriz4x4.png)
+[LINK](https://www.figma.com/board/Onc9sxunGlXpjNQXJqnAMF/Matriz-de-prioridade?node-id=0-1&t=Dq32iZJOkZ0Vwe6r-1)
+
+A partir da matriz realizamos a definição do MVP baseado nos requisitos localizados no quadrante superior esquerdo, no qual encontram-se aqueles com menor esforço técnico e maior valor de negócio. 
+
+A unica exceção é o **RF14**, que apesar de ter um esforço técnico mais alto, é um requisito primordial nessa primeira entrega para o cliente. Portando o **RNF02** e o **RNF05** que eram fortes candidatos ao MVP também entrarão por serem fortemente relacionados ao requisito RF14.
+-->
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.top", "search.suggest", "search.highlight", "content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+      
+        <script src="../../evidencias/prototipos/carousel.js"></script>
+      
+    
+  </body>
+</html>
