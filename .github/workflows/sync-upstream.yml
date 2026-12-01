@@ -1,0 +1,26 @@
+# Mantém este fork pessoal atualizado com o repositório principal da disciplina.
+# Roda a cada hora e também pode ser disparado manualmente (aba Actions → Run workflow).
+# Cada atualização na main do fork dispara o redeploy automático no Render e na Vercel.
+name: Sincronizar com o repositório principal
+
+on:
+  schedule:
+    - cron: "0 * * * *" # a cada hora (horário UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    # Evita rodar no repositório principal caso este arquivo seja enviado para lá
+    if: github.repository != 'mdsreq-fga-unb/REQ-2026.2-T01-IBRADA-NET'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Atualizar main a partir do upstream
+        env:
+          # Use o secret SYNC_TOKEN (PAT com escopo "workflow") se o upstream alterar arquivos
+          # de .github/workflows; sem ele, o GITHUB_TOKEN padrão resolve os demais casos.
+          GH_TOKEN: ${{ secrets.SYNC_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          gh api --method POST "repos/${{ github.repository }}/merge-upstream" -f branch=main
